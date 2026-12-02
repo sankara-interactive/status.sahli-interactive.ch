@@ -536,16 +536,16 @@
     "url": "https://www.insecor.ch",
     "icon": "https://icons.duckduckgo.com/ip3/www.insecor.ch.ico",
     "slug": "insecor",
-    "status": "down",
+    "status": "up",
     "uptime": "99.78%",
-    "uptimeDay": "98.74%",
-    "uptimeWeek": "99.82%",
-    "uptimeMonth": "97.80%",
-    "uptimeYear": "98.85%",
+    "uptimeDay": "98.60%",
+    "uptimeWeek": "99.80%",
+    "uptimeMonth": "97.79%",
+    "uptimeYear": "98.84%",
     "time": 1012,
-    "timeDay": 972,
-    "timeWeek": 942,
-    "timeMonth": 973,
+    "timeDay": 994,
+    "timeWeek": 946,
+    "timeMonth": 974,
     "timeYear": 1007,
     "dailyMinutesDown": {
       "2026-04-22": 46,
@@ -624,7 +624,7 @@
       "2026-10-27": 38,
       "2026-11-03": 5,
       "2026-11-16": 941,
-      "2026-12-02": 18
+      "2026-12-02": 20
     }
   },
   {
